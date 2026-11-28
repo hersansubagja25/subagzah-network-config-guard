@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUBAGZAH | Network Config Guard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="brand">SUBAG<span>ZAH</span></div>
+        <div class="status"><i></i> SYSTEM ONLINE</div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">NETWORK AUTOMATION PLATFORM</p>
+            <h1>Network Config <span>Guard</span></h1>
+            <p>Configuration Backup, Change Detection & Audit Platform</p>
+        </section>
+
+        <section class="metrics">
+            <article>
+                <small>REGISTERED DEVICES</small>
+                <strong id="total">0</strong>
+            </article>
+            <article>
+                <small>BACKUP RECORDS</small>
+                <strong id="backup-total">0</strong>
+            </article>
+            <article>
+                <small>CONFIG CHANGES</small>
+                <strong id="change-total">0</strong>
+            </article>
+            <article>
+                <small>AUDIT ALERTS</small>
+                <strong id="audit-total">0</strong>
+            </article>
+        </section>
+
+        <section class="panel">
+            <h2>Device Inventory</h2>
+            <div id="devices">Loading device inventory...</div>
+        </section>
+
+        <section class="panel">
+            <h2>Configuration Audit</h2>
+            <p>Submit a configuration snapshot for read-only security checks.</p>
+
+            <form id="audit-form">
+                <label for="audit-device">Select device</label>
+                <select id="audit-device" required>
+                    <option value="">Loading devices...</option>
+                </select>
+
+                <label for="config-text">Configuration snapshot</label>
+                <textarea
+                    id="config-text"
+                    rows="12"
+                    placeholder="Paste a sanitized configuration snapshot here..."
+                    required
+                ></textarea>
+
+                <button type="submit" id="audit-submit">RUN CONFIG AUDIT</button>
+            </form>
+
+            <p id="audit-message" role="status"></p>
+            <div id="audit-results">No audit report loaded.</div>
+        </section>
+    </main>
+
+    <footer>SUBAGZAH NETWORK CONFIG GUARD · VERSION 1.0</footer>
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>

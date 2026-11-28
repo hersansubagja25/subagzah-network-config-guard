@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+storage/backups/*
+storage/reports/*
+logs/*
+!storage/backups/.gitkeep
+!storage/reports/.gitkeep
+!logs/.gitkeep
+
+# Local environment and sensitive inventory
+config/devices.json
